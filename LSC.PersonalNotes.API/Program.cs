@@ -17,12 +17,15 @@ namespace LSC.PersonalNotes.API
             builder.Services.AddDbContext<PersonalNotesContext>(options =>
             {
                 options.UseSqlServer(
-                    builder.Configuration.GetConnectionString("DbContext"),
+                    builder.Configuration.GetConnectionString("DbConnect"),
                     providerOptions => providerOptions.EnableRetryOnFailure()
                 )
                 .EnableSensitiveDataLogging()
                 .EnableDetailedErrors();
             });
+
+            // application services
+            builder.Services.AddScoped<LSC.PersonalNotes.Application.Interfaces.ICategoryService, LSC.PersonalNotes.Infrastructure.Services.CategoryService>();
 
 
 
