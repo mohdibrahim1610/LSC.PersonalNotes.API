@@ -1,4 +1,7 @@
 
+using LSC.PersonalNotes.Infrastructure;
+using Microsoft.EntityFrameworkCore;
+
 namespace LSC.PersonalNotes.API
 {
     public class Program
@@ -8,6 +11,22 @@ namespace LSC.PersonalNotes.API
             var builder = WebApplication.CreateBuilder(args);
 
             // Add services to the container.
+
+
+            // Add services to the container.
+            builder.Services.AddDbContext<PersonalNotesContext>(options =>
+            {
+                options.UseSqlServer(
+                    builder.Configuration.GetConnectionString("DbContext"),
+                    providerOptions => providerOptions.EnableRetryOnFailure()
+                )
+                .EnableSensitiveDataLogging()
+                .EnableDetailedErrors();
+            });
+
+
+
+
 
             builder.Services.AddControllers();
             // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
