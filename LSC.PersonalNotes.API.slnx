@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="LSC.PersonalNotes.API\LSC.PersonalNotes.API.csproj" />
+  <Project Path="LSC.PersonalNotes.Application/LSC.PersonalNotes.Application.csproj" Id="c16a4b45-52c9-4596-87c5-beb967a63d39" />
+  <Project Path="LSC.PersonalNotes.Domain/LSC.PersonalNotes.Domain.csproj" Id="8d4a956d-9bd9-48bf-abe4-d6d1b579e5c8" />
+  <Project Path="LSC.PersonalNotes.Infrastructure/LSC.PersonalNotes.Infrastructure.csproj" Id="7ced4126-c11a-4e25-9364-4f11644ca096" />
+</Solution>
