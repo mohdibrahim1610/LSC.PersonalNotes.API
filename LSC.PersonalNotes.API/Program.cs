@@ -26,6 +26,8 @@ namespace LSC.PersonalNotes.API
 
             // application services
             builder.Services.AddScoped<LSC.PersonalNotes.Application.Interfaces.ICategoryService, LSC.PersonalNotes.Infrastructure.Services.CategoryService>();
+            builder.Services.AddScoped<LSC.PersonalNotes.Application.Interfaces.INoteService, LSC.PersonalNotes.Infrastructure.Services.NoteService>();
+            builder.Services.AddScoped<LSC.PersonalNotes.Application.Interfaces.IUserProfileService, LSC.PersonalNotes.Infrastructure.Services.UserProfileService>();
 
 
 
